@@ -1,0 +1,26 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: sans-serif; line-height: 1.6; }
+
+header { background: #333; color: white; padding: 1rem; position: sticky; top: 0; }
+nav ul { display: flex; list-style: none; justify-content: center; gap: 20px; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+
+section { padding: 2rem; max-width: 1000px; margin: auto; }
+
+/* Flexbox/Grid e Responsividade */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card-projeto {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+
+@media (max-width: 600px) {
+    header h1 { font-size: 1.2rem; }
+}
